@@ -1,9 +1,9 @@
-# NXDOMAIN Report (2026-12-19 07:09:33Z)
+# NXDOMAIN Report (2026-12-20 07:18:20Z)
 
 Checked domains: 482
 OK: 479
-NXDOMAIN: 3
-UNKNOWN: 0
+NXDOMAIN: 2
+UNKNOWN: 1
 
 Threshold: 3 consecutive NXDOMAIN
 
@@ -13,4 +13,4 @@ Threshold: 3 consecutive NXDOMAIN
 - windsurf.build
 
 ## Unknowns
-- (none)
+- comfyci.org
